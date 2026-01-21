@@ -2,7 +2,7 @@
   {
     "id": "lzcaiji",
     "name": "量子资源站",
-    "api": "https://cj.lzcaiji.com/api.php/provide/vod/at/xml",
+    "api": "https://cj.lzcaiji.com/api.php/provide/vod",
     "nsfw": false,
     "logo": "https://lzizy.net/template/lzizycom/static/picture/logo.png",
     "type": 0,
