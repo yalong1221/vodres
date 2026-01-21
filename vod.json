@@ -11,11 +11,11 @@
     }
   },
   {
-    "id": "wujinzy",
-    "name": "无尽资源站"
-    "api": "https://api.wujinapi.me/api.php/provide/vod",
-    "nsfw": true,
-    "logo": "https://wujinzy.com/template/ziyuan2/images/logo.jpg",
+    "id": "jinyingzy",
+    "name": "金鹰资源采集网"
+    "api": "https://jyzyapi.com/provide/vod",
+    "nsfw": false,
+    "logo": "https://jinyingzy.net/template/jinying/images/logo.png",
     "type": 0,
     "extra": {
       "gfw": false
