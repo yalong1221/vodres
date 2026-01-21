@@ -14,7 +14,7 @@
     "id": "wujinzy",
     "name": "无尽资源站"
     "api": "https://api.wujinapi.me/api.php/provide/vod",
-    "nsfw": false,
+    "nsfw": true,
     "logo": "https://wujinzy.com/template/ziyuan2/images/logo.jpg",
     "type": 0,
     "extra": {
