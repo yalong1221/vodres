@@ -7,7 +7,7 @@
     "logo": "https://lzizy.net/template/lzizycom/static/picture/logo.png",
     "type": 0,
     "extra": {
-      "gfw": false
+      "gfw": true
     }
   },
   {
